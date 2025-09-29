@@ -1,0 +1,53 @@
+[FILE] DI_Tema1_Actividad_desarrollo_login.pdf
+[FILE] .DS_Store
+[FILE] desarrollo de interfaz.docx
+[FILE] DI_01b_Rubrica.xlsx
+[DIR] Galeria de stock
+   [DIR] Sonidos stock
+      [FILE] not14.mp3
+      [FILE] teclado.mp3
+      [FILE] not08.mp3
+      [FILE] eliminado.mp3
+      [FILE] pompa.mp3
+   [FILE] .DS_Store
+   [DIR] Imagenes galeria
+      [FILE] estanteria-libros.jpg
+      [FILE] .DS_Store
+      [FILE] torre.jpg
+      [FILE] libro-luces.jpg
+      [FILE] libro-corazon.jpg
+      [FILE] estanteria-biblio.jpg
+      [FILE] paginas-libros.jpg
+      [FILE] biblio-curva.jpg
+      [FILE] surfero.jpg
+      [FILE] libro-canto.jpg
+      [FILE] libros-byn.jpg
+      [FILE] castillo.jpg
+      [FILE] biblioteca.jpg
+      [FILE] chica-libro.jpg
+      [FILE] lomo-libro.jpg
+   [FILE] Galeria de stock.zip
+   [FILE] Galeria de informacion app.docx
+   [DIR] Paleta colores
+      [FILE] rosa-verde.pdf
+      [FILE] amarillo-pastel.pdf
+      [FILE] rosa-marron.pdf
+      [FILE] rosa-pastel.pdf
+      [FILE] otoñal.pdf
+   [FILE] Galeria de informacion app.pdf
+   [DIR] Iconos web
+      [FILE] corazon.png
+      [FILE] .DS_Store
+      [FILE] busqueda.png
+      [FILE] libro-alt.png
+      [FILE] usuario.png
+      [FILE] agregar.png
+      [FILE] logotipo-de-instagram.png
+      [FILE] menu-hamburguesa.png
+      [FILE] google-black-icon.webp
+      [FILE] puntos-circulo-vertical.png
+      [FILE] marcador.png
+      [FILE] filtrar.png
+      [FILE] ajustes.png
+      [FILE] avion-de-papel.png
+[FILE] Planificacion proyecto.xlsx
